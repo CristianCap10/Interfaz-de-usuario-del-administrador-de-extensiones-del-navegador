@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+  <link rel="stylesheet" href="s.css">
+  <title>Frontend Mentor | Browser extensions manager UI</title>
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <style>
+    .attribution { font-size: 11px; text-align: center; }
+    .attribution a { color: hsl(228, 45%, 44%); }
+  </style>
+</head>
+<body>
+  <main class="main">
+    <div class="contenedor">
+      <div class="contenedor_header">
+        <div class="container_header">
+          <h2><img src="logo.svg"></h2>
+          <button type="button" class="action action_tema"><img src="icon-moon.svg"></button>
+        </div><!--container_header-->
+      </div><!--contenedor_header-->
+
+      <div class="contenedor_detalles">
+        <div class="container_header">
+          <h2 class="title_h2">Extensions List</h2>
+
+          <div class="box_action">
+            <button type="button" class="action_action active" data-action="todo">All</button>
+            <button type="button" class="action_action" data-action="activo">Active</button>
+            <button type="button" class="action_action" data-action="inactivo">Inactive</button>
+          </div><!--box_action-->
+        </div><!--container_header-->
+
+        <div class="contenedor_trabajos" id="contenedor">
+            <!-- <div class="box_content">
+              <div class="container_detalles_trabajos">
+                <div class="box_detalles">
+                    <div class="box_imagen">
+                    <img src="assets/images/logo-dom-snapshot.svg">
+                  </div>
+
+                  <div class="box_parrafo">
+                    <h2 class="title">DevLens</h2>
+                    <p class="parrafo">Quickly inspect page layouts and visualize element boundaries.</p>
+                  </div>
+                </div>
+
+                <div class="container_header">
+                  <button type="button" class="action action_remove">Remove</button>
+                  <button type="button" class="actions switch"></button>
+                </div>
+              </div>
+            </div> -->
+        </div><!--contenedor_trabajos-->
+      </div><!--contenedor_detalles-->
+    </div><!--contenedor-->
+  </main>
+</body>
+  <script defer src="index.js"></script>
+</html>
